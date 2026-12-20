@@ -1,0 +1,14 @@
+node_modules/
+*.sqlite*
+*.db
+*.csv
+.env*
+.DS_Store
+*.log
+
+node_modules/
+dist/
+*.sqlite*
+.env*
+.DS_Store
+local.mjs
